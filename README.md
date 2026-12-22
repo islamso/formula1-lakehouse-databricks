@@ -1,2 +1,6 @@
-# formula1-lakehouse-databricks
-End-to-end Formula 1 data lakehouse on Databricks: PySpark, Delta Lake, Unity Catalog, medallion architecture (bronze, silver, gold).
+# 🏎️ Formula 1 Data Lakehouse on Databricks
+An end-to-end data engineering project that builds a modern data lakehouse for Formula 1 historical data using Databricks, Apache Spark and Delta Lake.
+
+The pipeline ingests raw race data (circuits, races, drivers, constructors, results and sprints ), cleans and models it with the Medallion Architecture (Bronze → Silver → Gold), and makes it ready for analytics and dashboards.
+
+
