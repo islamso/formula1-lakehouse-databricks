@@ -56,13 +56,13 @@ Formula 1 historical data covering:
 | `sprints` | JSON (multiple files) | Sprint race results |
 
 ## 🛠️ Tech Stack
-### Databricks (Serverless compute)
-### Apache Spark — PySpark & Spark SQL
-### Delta Lake
-### Unity Catalog (catalogs, schemas, volumes)
-### Lakeflow Jobs (orchestration)
-### Databricks SQL & Dashboards
-### Git / GitHub (version control)
+- Databricks (Serverless compute)
+- Apache Spark — PySpark & Spark SQL
+- Delta Lake
+- Unity Catalog (catalogs, schemas, volumes)
+- Lakeflow Jobs (orchestration)
+- Databricks SQL & Dashboards
+- Git / GitHub (version control)
 
 
 
