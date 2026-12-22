@@ -32,6 +32,29 @@ flowchart LR
 | **Gold** | Aggregated, business-ready tables (e.g. driver and constructor standings) |
 
 ## 🗂️ Unity Catalog Structure
+formula                     (catalog)
+├── raw                     (schema)
+│   └── formula_files       (volume — landing zone for raw files)
+├── bronze                  (schema)
+├── silver                  (schema)
+└── gold                    (schema)
+
+## 📊 Data
+
+Formula 1 historical data covering:
+
+| Dataset | Format | Description |
+|---|---|---|
+| `circuits` | CSV | Race circuits and their locations |
+| `races` | CSV | Race calendar (season, round, date, circuit) |
+| `drivers` | JSON | Driver details (nested name structure) |
+| `constructors` | JSON | Teams / constructors |
+| `results` | JSON (multiple files) | Race results per driver |
+| `sprints` | JSON (multiple files) | Sprint race results |
+| `events` | JSON (multiple files) | Race-weekend events |
+
+
+
 
 
 
