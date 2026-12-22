@@ -33,12 +33,14 @@ flowchart LR
 
 ## 🗂️ Unity Catalog Structure
 
+```
 formula                     (catalog)
 ├── raw                     (schema)
 │   └── formula_files       (volume — landing zone for raw files)
 ├── bronze                  (schema)
 ├── silver                  (schema)
 └── gold                    (schema)
+```
 
 ## 📊 Data
 
