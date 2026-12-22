@@ -14,6 +14,8 @@ The pipeline ingests raw race data (circuits, races, drivers, constructors, resu
 - Add incremental data processing with Delta Lake
 
 ## 🏗️ Architecture
+## 🏗️ Architecture
+
 ```mermaid
 flowchart LR
     A[📦 Raw files<br/>CSV / JSON] --> B[📂 Landing<br/>Unity Catalog Volume]
@@ -22,5 +24,13 @@ flowchart LR
     D --> E[🥇 Gold<br/>Business-ready Delta tables]
     E --> F[📊 Databricks SQL<br/>Views & Dashboards]
 ```
+
+| Layer | Purpose |
+|---|---|
+| **Landing** | Raw source files stored in a Unity Catalog volume, untouched |
+| **Bronze** | Raw data loaded into Delta tables with an explicit schema and ingestion metadata |
+| **Silver** | Cleaned, renamed, de-duplicated and type-corrected data |
+| **Gold** | Aggregated, business-ready tables (e.g. driver and constructor standings) |
+
 
 
