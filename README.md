@@ -3,4 +3,14 @@ An end-to-end data engineering project that builds a modern data lakehouse for F
 
 The pipeline ingests raw race data (circuits, races, drivers, constructors, results and sprints ), cleans and models it with the Medallion Architecture (Bronze → Silver → Gold), and makes it ready for analytics and dashboards.
 
+## 📌 Project Objectives
+- Design a modern Data Lakehouse architecture on Databricks
+- Implement the Medallion Architecture (Bronze, Silver, Gold) for scalable data pipelines
+- Ingest, transform and model data with Apache Spark (PySpark and Spark SQL)
+- Store and manage data as Delta Lake tables
+- Organise and govern data with Unity Catalog
+- Build and orchestrate pipelines with Lakeflow Jobs
+- Create analytical views and dashboards with Databricks SQL
+- Add incremental data processing with Delta Lake
+
 
