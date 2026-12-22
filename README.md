@@ -32,6 +32,7 @@ flowchart LR
 | **Gold** | Aggregated, business-ready tables (e.g. driver and constructor standings) |
 
 ## 🗂️ Unity Catalog Structure
+
 formula                     (catalog)
 ├── raw                     (schema)
 │   └── formula_files       (volume — landing zone for raw files)
