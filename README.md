@@ -3,6 +3,7 @@ An end-to-end data engineering project that builds a modern data lakehouse for F
 
 The pipeline ingests raw race data (circuits, races, drivers, constructors, results and sprints ), cleans and models it with the Medallion Architecture (Bronze → Silver → Gold), and makes it ready for analytics and dashboards.
 
+
 ## 📌 Project Objectives
 - Design a modern Data Lakehouse architecture on Databricks
 - Implement the Medallion Architecture (Bronze, Silver, Gold) for scalable data pipelines
@@ -12,6 +13,7 @@ The pipeline ingests raw race data (circuits, races, drivers, constructors, resu
 - Build and orchestrate pipelines with Lakeflow Jobs
 - Create analytical views and dashboards with Databricks SQL
 - Add incremental data processing with Delta Lake
+
 
 ## 🏗️ Architecture
 
@@ -31,6 +33,7 @@ flowchart LR
 | **Silver** | Cleaned, renamed, de-duplicated and type-corrected data |
 | **Gold** | Aggregated, business-ready tables (e.g. driver and constructor standings) |
 
+
 ## 🗂️ Unity Catalog Structure
 
 ```
@@ -41,6 +44,7 @@ formula                     (catalog)
 ├── silver                  (schema)
 └── gold                    (schema)
 ```
+
 
 ## 📊 Data
 
@@ -54,6 +58,7 @@ Formula 1 historical data covering:
 | `constructors` | JSON | Teams / constructors |
 | `results` | JSON (multiple files) | Race results per driver |
 | `sprints` | JSON (multiple files) | Sprint race results |
+
 
 ## 🛠️ Tech Stack
 - Databricks (Serverless compute)
