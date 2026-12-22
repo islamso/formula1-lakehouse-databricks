@@ -54,7 +54,7 @@ Formula 1 historical data covering:
 | `constructors` | JSON | Teams / constructors |
 | `results` | JSON (multiple files) | Race results per driver |
 | `sprints` | JSON (multiple files) | Sprint race results |
-| `events` | JSON (multiple files) | Race-weekend events |
+
 
 
 
