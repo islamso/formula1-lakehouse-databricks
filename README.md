@@ -14,7 +14,6 @@ The pipeline ingests raw race data (circuits, races, drivers, constructors, resu
 - Add incremental data processing with Delta Lake
 
 ## 🏗️ Architecture
-## 🏗️ Architecture
 
 ```mermaid
 flowchart LR
@@ -31,6 +30,9 @@ flowchart LR
 | **Bronze** | Raw data loaded into Delta tables with an explicit schema and ingestion metadata |
 | **Silver** | Cleaned, renamed, de-duplicated and type-corrected data |
 | **Gold** | Aggregated, business-ready tables (e.g. driver and constructor standings) |
+
+## 🗂️ Unity Catalog Structure
+
 
 
 
