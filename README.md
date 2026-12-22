@@ -55,6 +55,15 @@ Formula 1 historical data covering:
 | `results` | JSON (multiple files) | Race results per driver |
 | `sprints` | JSON (multiple files) | Sprint race results |
 
+## 🛠️ Tech Stack
+### Databricks (Serverless compute)
+### Apache Spark — PySpark & Spark SQL
+### Delta Lake
+### Unity Catalog (catalogs, schemas, volumes)
+### Lakeflow Jobs (orchestration)
+### Databricks SQL & Dashboards
+### Git / GitHub (version control)
+
 
 
 
