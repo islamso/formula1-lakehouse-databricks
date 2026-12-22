@@ -18,8 +18,8 @@ The pipeline ingests raw race data (circuits, races, drivers, constructors, resu
 flowchart LR
     A[📦 Raw files<br/>CSV / JSON] --> B[📂 Landing<br/>Unity Catalog Volume]
     B --> C[🥉 Bronze<br/>Raw Delta tables]
-    C --> D[🥈 Silver<br/>Cleaned & conformed]
-    D --> E[🥇 Gold<br/>Business-ready tables]
+    C --> D[🥈 Silver<br/>Cleaned Delta tables]
+    D --> E[🥇 Gold<br/>Business-ready Delta tables]
     E --> F[📊 Databricks SQL<br/>Views & Dashboards]
 ```
 
