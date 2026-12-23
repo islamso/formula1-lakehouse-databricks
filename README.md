@@ -69,6 +69,11 @@ Formula 1 historical data covering:
 - Databricks SQL & Dashboards
 - Git / GitHub (version control)
 
+## 👤 Author
+I'm Islam, a Data Engineer with a background in Computer Science Engineering, specializing in Big Data, from Morocco. I also hold a Master's degree in Business and Data Analytics from London.
+
+I focus on building data pipelines, data warehouses, and scalable data solutions, with experience in technologies such as Python, SQL, PySpark, Databricks, and Azure.
+
 
 
 
